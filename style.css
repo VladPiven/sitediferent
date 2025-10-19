@@ -156,3 +156,31 @@ nav a:hover {
       cursor: pointer;
       background: black;
     }
+
+
+@media (max-width: 768px) {
+  .middle-container {
+    flex-direction: column;
+  }
+
+  .block2, .center-column, .block4, .block6 {
+    width: 100%;
+    position: static;
+    height: auto;
+  }
+
+  .block1, .block7 {
+    height: auto;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul li {
+    margin: 5px 0;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1em;
+  }
+}
